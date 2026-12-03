@@ -1,4 +1,5 @@
-004	branch	emmtmis		'create branchadd'
+005	branch	emmtmis		'branch commit 005'
+004	branch	emmtmis		'create branch'
 003	main	emmtmis		'add commit 003'
 002	main	emmtmis		'mv emmtmis emmtmis_empty.txt'
 001	main	emmtmis		'mkdir emmtmis and touch commitlog.txt'
