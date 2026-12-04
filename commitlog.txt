@@ -1,3 +1,5 @@
+005_b	branch	emmtmis		'branch commit 005'
+004_b	branch	emmtmis		'create branch'
 004	main	emmtmis		'add commit 004'
 003	main	emmtmis		'add commit 003'
 002	main	emmtmis		'mv emmtmis emmtmis_empty.txt'
